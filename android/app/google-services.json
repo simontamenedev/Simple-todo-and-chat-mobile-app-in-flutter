@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585669307246",
+    "project_id": "simon-tamene-cool-project",
+    "storage_bucket": "simon-tamene-cool-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585669307246:android:902dbff5eb4310b83f6f7f",
+        "android_client_info": {
+          "package_name": "com.example.todo_telegram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyOmv5uLn6vhdUhKg2oweLLKuAU3yDKNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
